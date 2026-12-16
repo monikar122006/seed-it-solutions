@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.3-print-percent-symbols",
       "lastSolvedAt": "2026-12-16T15:40:45.866Z"
+    },
+    "Q0.5": {
+      "questionId": "Q0.5",
+      "title": "Read and Print Integer",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.5-read-and-print-integer",
+      "lastSolvedAt": "2026-12-16T15:40:52.595Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T15:40:45.866Z"
+  "lastSynced": "2026-12-16T15:40:52.595Z"
 }
