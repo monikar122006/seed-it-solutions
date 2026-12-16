@@ -77,7 +77,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.7-print-float-with-3-decimals",
-      "lastSolvedAt": "2026-12-16T16:36:46.749Z"
+      "lastSolvedAt": "2026-12-16T16:37:01.902Z"
     },
     "Q0.11": {
       "questionId": "Q0.11",
@@ -91,21 +91,8 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.11-sum-of-two-integers",
       "lastSolvedAt": "2026-12-16T16:36:53.678Z"
-    },
-    "Q0.9": {
-      "questionId": "Q0.9",
-      "title": "Print Integer with Explicit Sign",
-      "level": 1,
-      "category": "General",
-      "difficulty": "Easy",
-      "language": "java",
-      "languages": [
-        "java"
-      ],
-      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
-      "lastSolvedAt": "2026-12-16T16:36:59.086Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T16:36:59.086Z"
+  "lastSynced": "2026-12-16T16:37:01.902Z"
 }
