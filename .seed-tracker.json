@@ -338,8 +338,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.46-classify-character-type",
       "lastSolvedAt": "2026-12-18T15:17:59.726Z"
+    },
+    "Q0.45": {
+      "questionId": "Q0.45",
+      "title": "Check Vowel or Consonant",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
+      "lastSolvedAt": "2026-12-18T15:44:02.539Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T15:43:50.544Z"
+  "lastSynced": "2026-12-18T15:44:02.539Z"
 }
