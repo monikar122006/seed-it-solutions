@@ -247,8 +247,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.37-leap-year-checker",
       "lastSolvedAt": "2026-12-18T13:54:43.084Z"
+    },
+    "Q0.40": {
+      "questionId": "Q0.40",
+      "title": "Month Name from Number",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.40-month-name-from-number",
+      "lastSolvedAt": "2026-12-18T13:55:13.526Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T13:54:43.084Z"
+  "lastSynced": "2026-12-18T13:55:13.526Z"
 }
