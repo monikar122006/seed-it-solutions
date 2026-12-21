@@ -8,4 +8,4 @@
 
 ## Problem
 
-Given a year, check whether it is a leap year
+Solved on SEED-IT Platform.
