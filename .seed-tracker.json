@@ -351,8 +351,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
       "lastSolvedAt": "2026-12-18T15:44:02.539Z"
+    },
+    "Q0.73": {
+      "questionId": "Q0.73",
+      "title": "Solid Rectangle Star Pattern",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.73-solid-rectangle-star-pattern",
+      "lastSolvedAt": "2026-12-21T15:51:34.647Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T15:44:02.539Z"
+  "lastSynced": "2026-12-21T15:51:34.647Z"
 }
