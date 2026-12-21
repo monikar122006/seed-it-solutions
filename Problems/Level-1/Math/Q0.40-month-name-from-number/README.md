@@ -8,4 +8,4 @@
 
 ## Problem
 
-Write a program to print the respective month name based on given input
+Solved on SEED-IT Platform.
