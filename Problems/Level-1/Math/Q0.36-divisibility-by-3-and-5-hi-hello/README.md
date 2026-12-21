@@ -8,4 +8,4 @@
 
 ## Problem
 
-Given an integer value, if it is divisible by 3 print “Hi”, if it is divisible by 5 print “Hello”. If it is divisible by both print “HiHello”
+Solved on SEED-IT Platform.
