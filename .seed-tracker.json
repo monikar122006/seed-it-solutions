@@ -481,8 +481,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern",
       "lastSolvedAt": "2026-12-22T15:29:31.870Z"
+    },
+    "Q0.84": {
+      "questionId": "Q0.84",
+      "title": "Repeated Number Triangle Pattern",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.84-repeated-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-22T15:36:25.062Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-22T15:29:31.870Z"
+  "lastSynced": "2026-12-22T15:36:25.062Z"
 }
