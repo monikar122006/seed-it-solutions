@@ -377,8 +377,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern",
       "lastSolvedAt": "2026-12-21T15:53:25.116Z"
+    },
+    "Q0.76": {
+      "questionId": "Q0.76",
+      "title": "Consecutive Number Triangle Pattern",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-22T14:26:19.225Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-21T15:53:25.116Z"
+  "lastSynced": "2026-12-22T14:26:19.225Z"
 }
