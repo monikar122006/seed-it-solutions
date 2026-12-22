@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-38%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-17-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-21-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-39%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-18-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-21-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 38 solutions
+- **JAVA**: 39 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-22 | [Q0.90 - Repeated N Digit Triangle Pattern](./Problems/Level-1/Math/Q0.90-repeated-n-digit-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.90-repeated-n-digit-triangle-pattern) |
 | 2026-12-22 | [Q0.84 - Repeated Number Triangle Pattern](./Problems/Level-1/Math/Q0.84-repeated-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.84-repeated-number-triangle-pattern) |
 | 2026-12-22 | [Q0.75 - Inverted Right Triangle Star Pattern](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) |
 | 2026-12-22 | [Q0.78 - Inverted Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.78-inverted-reverse-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.78-inverted-reverse-number-triangle-pattern) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) |
 | 2026-12-17 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) |
 | 2026-12-17 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) |
-| 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (38 Problems)</b></summary>
+<summary><b>Level 1 (39 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -83,6 +83,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.77 — Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) `Easy` · java
 - [Q0.78 — Inverted Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.78-inverted-reverse-number-triangle-pattern) `Beginner` · java
 - [Q0.84 — Repeated Number Triangle Pattern](./Problems/Level-1/Math/Q0.84-repeated-number-triangle-pattern) `Beginner` · java
+- [Q0.90 — Repeated N Digit Triangle Pattern](./Problems/Level-1/Math/Q0.90-repeated-n-digit-triangle-pattern) `Beginner` · java
 
 </details>
 
