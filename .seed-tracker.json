@@ -442,8 +442,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.72-solid-square-star-pattern",
       "lastSolvedAt": "2026-12-22T15:22:13.916Z"
+    },
+    "Q0.69": {
+      "questionId": "Q0.69",
+      "title": "Power Function Using Iteration",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.69-power-function-using-iteration",
+      "lastSolvedAt": "2026-12-22T15:24:34.227Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-22T15:22:13.916Z"
+  "lastSynced": "2026-12-22T15:24:34.227Z"
 }
