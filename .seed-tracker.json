@@ -468,8 +468,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.78-inverted-reverse-number-triangle-pattern",
       "lastSolvedAt": "2026-12-22T15:28:27.240Z"
+    },
+    "Q0.75": {
+      "questionId": "Q0.75",
+      "title": "Inverted Right Triangle Star Pattern",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern",
+      "lastSolvedAt": "2026-12-22T15:29:31.870Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-22T15:28:27.240Z"
+  "lastSynced": "2026-12-22T15:29:31.870Z"
 }
