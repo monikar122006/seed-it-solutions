@@ -429,8 +429,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.68-sum-of-proper-divisors",
       "lastSolvedAt": "2026-12-22T15:19:12.920Z"
+    },
+    "Q0.72": {
+      "questionId": "Q0.72",
+      "title": "Solid Square Star Pattern",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.72-solid-square-star-pattern",
+      "lastSolvedAt": "2026-12-22T15:22:13.916Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-22T15:19:12.920Z"
+  "lastSynced": "2026-12-22T15:22:13.916Z"
 }
