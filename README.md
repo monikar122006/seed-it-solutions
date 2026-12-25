@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-41%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-18-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-23-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-42%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-18-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-24-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 41 solutions
+- **JAVA**: 42 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-25 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.181-check-palindrome-number) |
 | 2026-12-23 | [Q0.152 - Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.152-average-of-array-elements) |
 | 2026-12-23 | [Q0.148 - Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) |
 | 2026-12-22 | [Q0.90 - Repeated N Digit Triangle Pattern](./Problems/Level-1/Math/Q0.90-repeated-n-digit-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.90-repeated-n-digit-triangle-pattern) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.40 - Month Name from Number](./Problems/Level-1/Math/Q0.40-month-name-from-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.40-month-name-from-number) |
 | 2026-12-18 | [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.37-leap-year-checker) |
 | 2026-12-17 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.14-ascii-code-to-character) |
-| 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (41 Problems)</b></summary>
+<summary><b>Level 1 (42 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -86,6 +86,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.90 — Repeated N Digit Triangle Pattern](./Problems/Level-1/Math/Q0.90-repeated-n-digit-triangle-pattern) `Beginner` · java
 - [Q0.148 — Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) `Easy` · java
 - [Q0.152 — Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) `Easy` · java
+- [Q0.181 — Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) `Easy` · java
 
 </details>
 
