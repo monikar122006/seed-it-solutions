@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-43%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-18-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-25-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-44%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-18-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-26-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 43 solutions
+- **JAVA**: 44 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-29 | [Q0.174 - Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) |
 | 2026-12-25 | [Q0.180 - Reverse an Integer](./Problems/Level-1/General/Q0.180-reverse-an-integer) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.180-reverse-an-integer) |
 | 2026-12-25 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.181-check-palindrome-number) |
 | 2026-12-23 | [Q0.152 - Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.152-average-of-array-elements) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.39 - Day of Week from Number](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) |
 | 2026-12-18 | [Q0.36 - Divisibility by 3 and 5 (Hi-Hello)](./Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello) |
 | 2026-12-18 | [Q0.40 - Month Name from Number](./Problems/Level-1/Math/Q0.40-month-name-from-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.40-month-name-from-number) |
-| 2026-12-18 | [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.37-leap-year-checker) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (43 Problems)</b></summary>
+<summary><b>Level 1 (44 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -86,6 +86,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.90 — Repeated N Digit Triangle Pattern](./Problems/Level-1/Math/Q0.90-repeated-n-digit-triangle-pattern) `Beginner` · java
 - [Q0.148 — Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) `Easy` · java
 - [Q0.152 — Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) `Easy` · java
+- [Q0.174 — Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) `Easy` · java
 - [Q0.180 — Reverse an Integer](./Problems/Level-1/General/Q0.180-reverse-an-integer) `Easy` · java
 - [Q0.181 — Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) `Easy` · java
 
