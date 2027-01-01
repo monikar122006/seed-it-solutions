@@ -611,8 +611,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.227-reverse-second-half-of-array",
       "lastSolvedAt": "2026-12-31T13:57:41.787Z"
+    },
+    "Q0.228": {
+      "questionId": "Q0.228",
+      "title": "Second Largest Element in Array",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.228-second-largest-element-in-array",
+      "lastSolvedAt": "2027-01-01T16:22:46.952Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-31T13:57:41.787Z"
+  "lastSynced": "2027-01-01T16:22:46.952Z"
 }
