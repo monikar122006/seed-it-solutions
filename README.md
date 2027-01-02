@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-49%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-19-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-30-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-50%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-20-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-30-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 49 solutions
+- **JAVA**: 50 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-02 | [Q0.27 - Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.27-scan-letters-only) |
 | 2027-01-02 | [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) |
 | 2027-01-02 | [Q0.228 - Second Largest Element in Array](./Problems/Level-1/General/Q0.228-second-largest-element-in-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.228-second-largest-element-in-array) |
 | 2026-12-31 | [Q0.227 - Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-21 | [Q0.73 - Solid Rectangle Star Pattern](./Problems/Level-1/Math/Q0.73-solid-rectangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.73-solid-rectangle-star-pattern) |
 | 2026-12-18 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) |
 | 2026-12-18 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
-| 2026-12-18 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (49 Problems)</b></summary>
+<summary><b>Level 1 (50 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -64,6 +64,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.18 — Format Float with Variable Precision](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) `Easy` · java
 - [Q0.22 — Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) `Easy` · java
 - [Q0.26 — Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) `Beginner` · java
+- [Q0.27 — Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) `Beginner` · java
 - [Q0.28 — Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) `Easy` · java
 - [Q0.32 — Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) `Easy` · java
 - [Q0.35 — Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) `Easy` · java
