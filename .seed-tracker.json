@@ -637,8 +637,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter",
       "lastSolvedAt": "2027-01-02T14:33:41.312Z"
+    },
+    "Q0.27": {
+      "questionId": "Q0.27",
+      "title": "Scan Letters Only",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.27-scan-letters-only",
+      "lastSolvedAt": "2027-01-02T14:36:56.836Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T14:33:41.312Z"
+  "lastSynced": "2027-01-02T14:36:56.836Z"
 }
